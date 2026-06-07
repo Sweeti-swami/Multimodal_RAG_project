@@ -1,0 +1,30 @@
+# Keys – NEVER commit these
+keys/
+*.json
+!requirements*.json
+
+# Environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Data (large files)
+data/processed/
+data/raw/*.pdf
+
+# IDE
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/
+
+# OS files
+.DS_Store
+**/.DS_Store
