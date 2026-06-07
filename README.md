@@ -2,6 +2,8 @@
 
 A complete **Retrieval-Augmented Generation (RAG)** pipeline built on top of the IFC 2024 Annual Report PDF, powered by **Gemini 2.0 Flash** via **Vertex AI**.
 
+🎬 **[Watch Working Demo Video](https://drive.google.com/file/d/1smmZFiQCAw4Vw5TteSoyYAOahNw7JMTF/view?usp=sharing)**
+
 ---
 
 ## 🚀 Quick Start
