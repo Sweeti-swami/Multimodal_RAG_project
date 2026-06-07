@@ -66,7 +66,7 @@ python scripts/compare_vector_stores.py
 
 ```
 rag_project/
-├── keys/gcp-key.json          ← YOUR GCP KEY (never commit this!)
+├── keys/gcp-key.json          ← YOUR GCP KEY 
 ├── .env                      ← Environment variables
 ├── requirements.txt
 ├── Dockerfile
